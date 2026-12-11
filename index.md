@@ -1,0 +1,71 @@
+# Swim Portal Stopwatch: Support
+
+Swim Portal Stopwatch is a stopwatch built for swim coaches. Time laps, and count and time strokes at the same time, with big buttons that forgive a bad thumb aim. You sign in with your Swim Portal coach account, and while a race runs you can bring up a swimmer's best times, splits and time standards for quick reference. It works on iPhone and iPad (iOS 18 or later).
+
+[Privacy Policy](privacy)
+
+## Contact
+
+Questions, bug reports or ideas: email the developer at [wavmaker11@gmail.com](mailto:wavmaker11@gmail.com).
+
+Please include your device model, iOS version and the app version (so I can help quickly).
+
+## Signing in
+
+The app is for coaches and administrators of a team that uses Swim Portal. Sign in with the same email and password you use on the Swim Portal website. Family accounts can't sign in to the app. Your password is used only to sign in; the app does not keep it, and keeps a sign-in token on your phone instead. If you can't sign in, check that you can sign in on the website first, or ask your team's administrator to approve your account. Use **Sign out** in Settings when you finish on a shared phone.
+
+## Swimmer and event reference
+
+Tap the reference button in the middle of the bottom row to open the reference sheet over the stopwatch. Choose a swimmer and an event to see their best time, best splits, goal times and time standards, and how close they are. The stopwatch keeps running while the sheet is open. The splits you choose to show appear in a strip under the lap list, so you can read them while the clock runs.
+
+## Getting started
+
+In the app, tap the gear icon in the lower right corner to open **Settings**, then tap **View Instructions** for a full guide. The basics:
+
+- **Start, Lap, Stop:** time a race and record each lap. Tap **Save** after Stop to keep it, or **Reset** to clear it.
+- **Count:** tap for each stroke cycle. The count for each lap shows in the lap list. It works with or without the clock running.
+- **Rate:** tap at the start of a cycle and again after counting 1, 2 or 3 cycles (set **Cycles to Count** in Settings). The app works out the stroke rate, and the lap list shows the median rate for each lap. Tap a lap row to see every rate taken in that lap. With Cycles to Count set to 1, Count and Rate combine into one button.
+- **Add :05:** missed the start? When the clock is at zero, tap Add :05 a few times, then press Start on the matching second of the race clock to sync up.
+- **Alt Lap:** adds the last two splits for you, so 50 splits give you 100 splits.
+- **Saved races:** tap the folder icon to open, search, edit, share and delete saved races.
+
+## Advanced Stats Mode
+
+Turn on **Advanced Stats Mode** at the top of Settings to time what happens at each wall. The Lap button becomes **Next Mark** and records, in order, the **Breakout**, **Turn Start** and **Turn End** of each lap. Each lap then shows its three parts along with the stroke count and median rate. If you miss a mark, hold the Next Mark button for half a second to skip it, or fix it afterwards with **Edit > Edit Marks** in the saved race. You can only switch the mode on or off while the stopwatch is reset.
+
+## Saving, searching and sharing races
+
+- **Edit** a saved race to add a name, swimmer, event and course (SCY, SCM or LCM). You can then search by swimmer, event, course or name; several words work together, like "jane 100 free".
+- **Change stroke counts** in any lap in half-stroke steps, before or after saving.
+- **Share** a single race as a PDF or a spreadsheet (CSV).
+- **Export several races at once:** tap **Select**, tick the races, tap **Export**, and choose a PDF for each race, a CSV for each race, or one spreadsheet of every lap of every race.
+- **Delete several races at once:** tap **Select**, tick the races, tap **Delete**.
+
+## If the app closes, and starting quickly
+
+- **Resume:** a race in progress is kept on your phone after every tap. If the app closes or the phone restarts before you Save, the app offers to **Resume** or **Discard** it the next time you open it. A running clock keeps counting, so no time is lost.
+- **Lock Screen and Dynamic Island:** while a race runs, its time also shows on the lock screen and in the Dynamic Island. The first time, iOS asks whether to allow Live Activities (you can change this in the iPhone Settings app).
+- **Start without opening the app:** add the **Start Stopwatch** control to Control Center or the Lock Screen (touch and hold, tap Add a Control, choose Swim Portal Stopwatch), assign it to the Action Button (iPhone 15 Pro and later), or tell Siri "Start the stopwatch in Swim Portal Stopwatch". The clock counts from the moment you pressed. Opening an app takes a moment, so for the most exact start, press Start in the app.
+
+## Frequently asked questions
+
+**What does Auto Half Stroke Mode do?**
+In freestyle and backstroke a swimmer may finish a lap with half a stroke cycle. With the setting on, if your taps suddenly come more than 30% faster than the tap before (for example, when you switch to tapping every hand entry as the swimmer nears the wall), the Count button counts in halves until you press Lap or Reset. It needs a steady rhythm first, at least three taps in the lap.
+
+**Can I change the units of the stroke rate?**
+Yes. In Settings choose **Seconds Per Cycle** (the default) or **Cycles Per Minute**.
+
+**Can I turn the haptics off, or choose which buttons buzz?**
+Yes. In Settings you can choose which buttons give haptic feedback. You can also flip the buttons horizontally.
+
+**Will the screen stay on?**
+Yes, while the stopwatch is showing. It is allowed to lock after 30 minutes with no taps, and a running clock stays correct while the phone is locked.
+
+**Are my saved races backed up?**
+Races are saved on your device. When you are signed in to iCloud, they are also backed up to your private iCloud account and can appear on your other devices. See the [Privacy Policy](privacy).
+
+**I deleted a race by mistake.**
+Deleted races cannot be brought back, which is why the app asks you to confirm when you delete several at once.
+
+**Does the app collect my data?**
+Only what it needs to sign you in. See the [Privacy Policy](privacy).
