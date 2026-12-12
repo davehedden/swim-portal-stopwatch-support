@@ -1,6 +1,6 @@
 # Swim Portal Stopwatch: Privacy Policy
 
-_Last updated: December 11, 2026 (draft for review)_
+_Last updated: December 12, 2026 (draft for review)_
 
 [Back to Support](./)
 
@@ -16,11 +16,15 @@ Swim Portal Stopwatch is a stopwatch for swim coaches that signs in to your team
 
 ## What Swim Portal sends to the app
 
-To show reference information, Swim Portal sends the app information about swimmers on your team: names, ages, practice groups, meet entries, race results, split times, goal times and time standards. Swim Portal does not store addresses, phone numbers or financial information. The app shows this information on your screen and may keep a temporary copy on your device so it can be shown quickly. Signing out removes the token and the copy.
+To show reference information, Swim Portal sends the app information about swimmers on your team: names, ages, practice groups, meet entries, race results, split times, goal times and time standards. Swim Portal does not store addresses, phone numbers or financial information. The app shows this information on your screen and may keep a temporary copy on your device so it can be shown quickly. If you choose to download a **pool day pack** (see below), the app keeps a longer-lasting copy for that meet. Signing out removes the token, the temporary copies and every pool day pack.
+
+## Pool day packs (use with no signal)
+
+A pool day pack is an optional download of one meet's information so the reference sheet, the splits strip and the Next and Previous buttons work at a pool with no signal. When you tap Download, the app asks Swim Portal for the swimmers entered in that meet (optionally only the sites and practice groups you chose in Settings) and, for each, their names, ages, practice groups and sites, their entries, and the reference information described above for those events. The pack is saved in the app's own protected storage on your device, is not included in device backups or iCloud, and is not shared with anyone. It stays until you remove it (Settings, Offline packs), you sign out, or you delete the app. The app does not download a pack unless you ask it to.
 
 ## Information stored on your device and in iCloud
 
-When you save a race, the app stores its data (lap times, stroke counts and rates, and any race name, swimmer name, event and course you type in) on your device, along with your settings and a copy of a race in progress so it can be resumed if the app closes. Deleting the app removes the data on your device.
+When you save a race, the app stores its data (lap times, stroke counts and rates, and any race name, swimmer name, event and course you type in) on your device. If you had chosen a swimmer on the reference sheet, the app also fills in that swimmer's name, event and course and saves the target splits that were showing, so the saved race can compare your times with them. This is stored on your device, along with your settings and a copy of a race in progress so it can be resumed if the app closes. Deleting the app removes the data on your device.
 
 When you are signed in to iCloud on your device, your saved races are also stored in your **private iCloud account** using Apple's CloudKit, so they are backed up and can appear on your other devices. This data is held by Apple under your own Apple ID and is not accessible to the developer or to anyone else. You can stop this by turning off iCloud for the app in your device's Settings app. Apple's handling of iCloud data is described in [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 

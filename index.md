@@ -18,6 +18,15 @@ The app is for coaches and administrators of a team that uses Swim Portal. Sign 
 
 Tap the reference button in the middle of the bottom row to open the reference sheet over the stopwatch. Choose a swimmer and an event to see their best time, best splits, goal times and time standards, and how close they are. The stopwatch keeps running while the sheet is open. The splits you choose to show appear in a strip under the lap list, so you can read them while the clock runs.
 
+
+### Following a meet: Next and Previous
+
+When you open an event from "At a meet", a bar above the splits strip shows the event and swimmer with Previous and Next buttons. They step through the meet in running order (by event, slowest entry time first, swimmers with no time first); the order follows the seed times, so it is only an approximation of the real heats. They work when the clock is reset, or after the race is saved. In Settings, "Swimmers I Time" lets you choose the sites and practice groups you follow, and the At a meet list can also be narrowed to one day.
+
+### Pool day packs
+
+On the At a meet list, tap Download to save the meet on your phone. After that the swimmer lists, references and Next and Previous work with no signal. Tap the menu next to "Saved on this phone" to update or remove the pack. Packs are also listed in Settings under Offline packs, and are removed when you sign out. Download again before the meet if entries changed.
+
 ## Getting started
 
 In the app, tap the gear icon in the lower right corner to open **Settings**, then tap **View Instructions** for a full guide. The basics:
