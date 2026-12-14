@@ -34,6 +34,12 @@ When the strip is showing anything other than the best time, its title line says
 
 When you open an event from "At a meet", a bar above the splits strip shows the event and swimmer with Previous and Next buttons. They step through the meet in running order (by event, slowest entry time first, swimmers with no time first); the order follows the seed times, so it is only an approximation of the real heats. They work when the clock is reset, or after the race is saved. In Settings, "Swimmers I Time" lets you choose the sites and practice groups you follow, and the At a meet list can also be narrowed to one day.
 
+### Practice pack
+
+On the **Find a swimmer** tab, tap **Download** to save the swimmers at the sites and in the groups you chose in Settings (Swimmers I Time; everyone if none are chosen). Every swimmer's best times, splits, goals, standards and team records for the events they have swum in the last three years are then on your phone, so looking a swimmer up at practice is instant and works with no signal. Searching by name shows the practice pack's swimmers immediately. An event a swimmer has never swum, or a swimmer outside your sites, is looked up on the portal as before.
+
+The pack keeps itself current: when the app opens it checks (at most about once an hour) whether results, goals, standards or team records have changed and, with "Update the practice pack automatically" on in Settings, downloads only the swimmers who changed. If it can't reach the portal, the pack row shows when the data is from. You can also tap the menu on the pack row and choose **Update now**, or remove the pack. Changing your sites or groups in Settings shows an **Update** button so the pack follows them.
+
 ### Pool day packs
 
 On the At a meet list, tap Download to save the meet on your phone. After that the swimmer lists, references and Next and Previous work with no signal. Tap the menu next to "Saved on this phone" to update or remove the pack. Packs are also listed in Settings under Offline packs, and are removed when you sign out. Download again before the meet if entries changed.

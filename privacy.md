@@ -1,6 +1,6 @@
 # Swim Portal Stopwatch: Privacy Policy
 
-_Last updated: December 12, 2026 (draft for review)_
+_Last updated: December 14, 2026 (draft for review)_
 
 [Back to Support](./)
 
@@ -16,11 +16,15 @@ Swim Portal Stopwatch is a stopwatch for swim coaches that signs in to your team
 
 ## What Swim Portal sends to the app
 
-To show reference information, Swim Portal sends the app information about swimmers on your team: names, ages, practice groups, meet entries, race results, split times, goal times and time standards. Swim Portal does not store addresses, phone numbers or financial information. The app shows this information on your screen and may keep a temporary copy on your device so it can be shown quickly. If you choose to download a **pool day pack** (see below), the app keeps a longer-lasting copy for that meet. Signing out removes the token, the temporary copies and every pool day pack.
+To show reference information, Swim Portal sends the app information about swimmers on your team: names, ages, practice groups, meet entries, race results, split times, goal times and time standards. Swim Portal does not store addresses, phone numbers or financial information. The app shows this information on your screen and may keep a temporary copy on your device so it can be shown quickly. If you choose to download a **pool day pack** (see below), the app keeps a longer-lasting copy for that meet. Signing out removes the token, the temporary copies, every pool day pack and the practice pack.
 
 ## Pool day packs (use with no signal)
 
 A pool day pack is an optional download of one meet's information so the reference sheet, the splits strip and the Next and Previous buttons work at a pool with no signal. When you tap Download, the app asks Swim Portal for the swimmers entered in that meet (optionally only the sites and practice groups you chose in Settings) and, for each, their names, ages, practice groups and sites, their entries, and the reference information described above for those events. The pack is saved in the app's own protected storage on your device, is not included in device backups or iCloud, and is not shared with anyone. It stays until you remove it (Settings, Offline packs), you sign out, or you delete the app. The app does not download a pack unless you ask it to.
+
+## Practice packs (use at practice with no wait)
+
+A practice pack is an optional download of reference information for the swimmers at the sites and in the practice groups you choose in Settings (or every swimmer, if you choose none), so a swimmer's best times and standards appear at once at practice, even with no signal. When you tap Download, the app asks Swim Portal for those swimmers' names, ages, practice groups and sites, and for each of them the reference information described above for the events they have swum in the last three years. The pack is saved in the app's own protected storage on your device, is not included in device backups or iCloud, and is not shared with anyone. If you leave "Update the practice pack automatically" on in Settings, the app checks with Swim Portal when it opens (at most about once an hour) and downloads only what changed. The pack stays until you remove it (Settings, Offline packs), you sign out, or you delete the app. The app does not download a practice pack unless you ask it to.
 
 ## Information stored on your device and in iCloud
 
