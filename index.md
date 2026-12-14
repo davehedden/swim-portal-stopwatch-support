@@ -26,6 +26,8 @@ Right under the best time, **Show on the stopwatch** chooses which splits appear
 
 Further down, **Championship cuts**, **USA motivational times** and **Team records** (the JETS record for the swimmer's age group and the Open record, with who holds it and how far their best time is from it) show how close the swimmer is. Team records are kept for yards and long course meters.
 
+After you stop the stopwatch, any **new** championship cut, USA motivational time or team record the swimmer doesn't have yet, and whose time the final time equals or beats, appears as a badge column after Final. Each shows the standard's name and its exact qualifying time, so you can check it against the official time on the scoreboard. Swipe the strip sideways to see them all.
+
 When the strip is showing anything other than the best time, its title line says so in orange capitals (GOAL or CUSTOM).
 
 ### Following a meet: Next and Previous
