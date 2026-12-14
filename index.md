@@ -16,8 +16,17 @@ The app is for coaches and administrators of a team that uses Swim Portal. Sign 
 
 ## Swimmer and event reference
 
-Tap the reference button in the middle of the bottom row to open the reference sheet over the stopwatch. Choose a swimmer and an event to see their best time, best splits, goal times and time standards, and how close they are. The stopwatch keeps running while the sheet is open. The splits you choose to show appear in a strip under the lap list, so you can read them while the clock runs.
+Tap the reference button in the middle of the bottom row to open the reference sheet over the stopwatch. Choose a swimmer and an event to see their best time, best splits, goal time and time standards, and how close they are. The stopwatch keeps running while the sheet is open.
 
+Right under the best time, **Show on the stopwatch** chooses which splits appear in the strip under the lap list:
+
+- **Best swim splits** (chosen automatically). If the best swim has no recorded splits, or only some, the splits are estimated from the swimmer's last 3 swims (or the team's Top 10 when those aren't available), and the strip says "est. splits".
+- **Goal time splits**: the swimmer's nearest goal for that event whose target date hasn't passed (or, if every date has passed, the most recent). A goal they have already met, meaning their best time is as fast or faster, is never shown.
+- **Custom time splits**: type any time (like 10499 for 1:04.99) to see its splits, then tap **Show on the stopwatch**. Nothing changes on the stopwatch until you do.
+
+Further down, **Championship cuts**, **USA motivational times** and **Team records** (the JETS record for the swimmer's age group and the Open record, with who holds it and how far their best time is from it) show how close the swimmer is. Team records are kept for yards and long course meters.
+
+When the strip is showing anything other than the best time, its title line says so in orange capitals (GOAL or CUSTOM).
 
 ### Following a meet: Next and Previous
 
